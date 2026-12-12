@@ -26,7 +26,7 @@ Membangun mail server lokal berbasis Ubuntu Server 24.04 LTS dengan domain `kelo
 
 - [x] **Tahap Awal (3 Desember 2026)**: Pembuatan repositori GitHub & unggah proposal (`Proposal_SO_Kelompok_5.docx`)
 - [x] **Progres 1 (6 Desember 2026)**: Instalasi Ubuntu 24.04.4 LTS pada VM dan pembaruan paket sistem
-- [ ] **Progres 2 (13 Desember 2026)**: Hostname & IP statis, DNS Server (Bind9, MX Record), instalasi & konfigurasi Postfix + Dovecot, uji kirim-terima via terminal
+- [x] **Progres 2 (13 Desember 2026)**: Hostname & IP statis, DNS Server (Bind9, MX Record), instalasi & konfigurasi Postfix + Dovecot, uji kirim-terima via terminal
 - [ ] **Progres 3 (20 Desember 2026)**: Instalasi Apache2 & Roundcube Webmail (MariaDB), uji kirim-terima via browser
 - [ ] **Progres 4 (27 Desember 2026)**: Konfigurasi SSL/TLS, pengujian & analisis (`/var/log/mail.log`), slide pitching
 - [ ] **Presentasi Final (30 Desember 2026)**: Pitching (maks. 10 menit) & demonstrasi langsung
