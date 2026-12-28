@@ -37,7 +37,6 @@ Membangun mail server lokal berbasis Ubuntu Server 24.04 LTS dengan domain `kelo
 |---|---|
 | `docs/` | Proposal, laporan progres, laporan akhir |
 | `configs/` | File konfigurasi (Bind9, Postfix, Dovecot, Apache2, Roundcube) |
-| `tests/` | Hasil dan log pengujian |
 
 ## Informasi Server (diperbarui seiring progres)
 
