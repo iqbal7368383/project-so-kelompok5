@@ -37,15 +37,11 @@ Membangun mail server lokal berbasis Ubuntu Server 24.04 LTS dengan domain `kelo
 |---|---|
 | `docs/` | Proposal, laporan progres, laporan akhir |
 | `configs/` | File konfigurasi (Bind9, Postfix, Dovecot, Apache2, Roundcube) |
-| `scripts/` | Skrip bantu dan skrip pengujian |
-| `screenshots/` | Bukti implementasi dan pengujian |
 | `tests/` | Hasil dan log pengujian |
 
 ## Informasi Server (diperbarui seiring progres)
 
-| Komponen | Nilai |
 |---|---|
 | OS | Ubuntu Server 24.04 LTS |
 | Domain | `kelompok5.local` |
 | Hostname | `mail.kelompok5.local` |
-| Alamat IP | _(menyusul setelah IP statis dikonfigurasi)_ |
