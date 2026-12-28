@@ -1,0 +1,13 @@
+; Zona DNS Forward untuk kelompok5.local - Kelompok 5
+$TTL    604800
+@       IN      SOA     mail.kelompok5.local. admin.kelompok5.local. (
+                              2         ; Serial
+                         604800         ; Refresh
+                          86400         ; Retry
+                        2419200         ; Expire
+                         604800 )       ; Negative Cache TTL
+;
+@       IN      NS      mail.kelompok5.local.
+@       IN      MX      10 mail.kelompok5.local.
+@       IN      A       10.0.2.15
+mail    IN      A       10.0.2.15
